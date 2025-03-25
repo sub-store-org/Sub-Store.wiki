@@ -1,1 +1,24 @@
-1
+## 配置方式
+
+配置文件 `[General]` 部分添加
+
+`resource-parser = https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-parser.loon.min.js`
+
+然后更新外部资源
+
+## 支持参数
+
+- `includeUnsupportedProxy`
+
+参考 [链接参数说明](https://github.com/sub-store-org/Sub-Store/wiki/%E9%93%BE%E6%8E%A5%E5%8F%82%E6%95%B0%E8%AF%B4%E6%98%8E) 中的同参数说明
+
+一般来说 Sub-Store 会自动读取 Loon 运行环境的 `build`, 无需手动设置
+
+- `resourceUrlOnly`
+
+仅使用远程资源, 忽略 Loon 自身解析数据
+
+截图参考:
+![IMG_190FF6EE6706-1](https://github.com/user-attachments/assets/812dc011-8a82-4091-8a22-21930aaf6767)
+
+
