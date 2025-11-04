@@ -1,4 +1,4 @@
-- [安卓](https://github.com/sub-store-org/Sub-Store/tree/master/config)
+- [安装](https://github.com/sub-store-org/Sub-Store/tree/master/config)
 
 - [脚本使用说明](https://github.com/sub-store-org/Sub-Store/wiki/%E8%84%9A%E6%9C%AC%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
