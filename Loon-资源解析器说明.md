@@ -18,6 +18,15 @@
 
 仅使用远程资源, 忽略 Loon 自身解析数据
 
+- `ua`
+
+拉取订阅时使用的 User-Agent
+
+- `timeout`
+
+拉取订阅请求超时, 单位 `ms`
+
+
 截图参考:
 ![IMG_190FF6EE6706-1](https://github.com/user-attachments/assets/812dc011-8a82-4091-8a22-21930aaf6767)
 
