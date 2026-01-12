@@ -16,11 +16,11 @@
 
 - `resourceUrlOnly`
 
-仅使用远程资源, 忽略 Loon 自身解析数据
+仅使用远程资源, 忽略 Loon 自身解析数据. 因为有些小学生机场主不给 Loon 下发支持的协议, 可以开这个尝试
 
 - `ua`
 
-拉取订阅时使用的 User-Agent
+拉取订阅时使用的 User-Agent. 默认为 `clash.meta/v1.19.16`. 有些小学生机场主不给下发支持的协议, 可以尝试设置为别的 User-Agent
 
 - `timeout`
 
