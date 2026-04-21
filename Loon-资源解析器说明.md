@@ -14,7 +14,9 @@
 
 - `ua`
 
-拉取订阅时使用的 User-Agent. 默认为 `clash.meta/v1.19.16`. 有些小学生机场主不给下发支持的协议, 可以尝试设置为别的 User-Agent
+拉取订阅时使用的 User-Agent. 默认类似这样 `clash.meta/v1.19.16`, 会随版本发布自动变成最新的 mihomo release 版本. 有些小学生机场主不给下发支持的协议, 可以尝试设置为别的 User-Agent, 例如 `v2ray`, `clash-verge/v2.4.7`, `Shadowrocket/3131 CFNetwork/3860.500.112 Darwin/25.4.0 iPhone16,2` 等(注意要换成最新的, 可能机场会判断版本区分协议).
+
+>我一般是 https://webhook.site 拿到一个地址 然后在 客户端 里当订阅加一下. 然后回网页上看 User-Agent, 这样能知道最新的客户端的 User-Agent.
 
 ⚠️ 订阅链接尽量用通用链接或会下发协议的链接
 比如你已经知道小学生机场主不给 Loon 下发支持的协议了, 你就别用机场后台的 Loon 专用链接...
