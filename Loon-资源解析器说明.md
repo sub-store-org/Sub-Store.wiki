@@ -29,6 +29,9 @@
 
 拉取订阅请求超时, 单位 `ms`
 
+- `age-secret-key` 配置 age 解密私钥
+
+age 加密解密功能 可查看 https://t.me/zhetengsha/5876
 
 截图参考:
 ![IMG_190FF6EE6706-1](https://github.com/user-attachments/assets/812dc011-8a82-4091-8a22-21930aaf6767)
