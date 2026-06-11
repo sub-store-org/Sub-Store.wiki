@@ -1,4 +1,11 @@
-## 配置方式
+## 新版 Loon 3.5.0(969)及以上版本的资源解析器插件
+
+[`https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin`](https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/Loon-parser.plugin)
+
+<img width="248" height="224" alt="image" src="https://github.com/user-attachments/assets/efc4b803-528c-4a96-9e1f-880cdc592284" />
+
+
+## 旧版资源解析器配置方式
 
 配置文件 `[General]` 部分添加
 
@@ -34,6 +41,6 @@
 age 加密解密功能 可查看 https://t.me/zhetengsha/5876
 
 截图参考:
-![IMG_190FF6EE6706-1](https://github.com/user-attachments/assets/812dc011-8a82-4091-8a22-21930aaf6767)
 
+<img width="338" height="316" alt="image" src="https://github.com/user-attachments/assets/a6a32c9f-dbd1-4c5f-bce1-76e273a0b75e" />
 
