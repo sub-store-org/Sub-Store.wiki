@@ -33,7 +33,7 @@ sub.store = 127.0.0.1
 
 Android 版: [Magisk, KernelSU & APatch 模块](https://t.me/zhetengsha/1008), [SubCase: Android App 版](https://github.com/sionnx/SubCase), [Termux 版](https://t.me/e58695/205)
 
-[Docker 版](https://hub.docker.com/r/xream/sub-store), [之前整理的一些搭建教程](https://xream.notion.site/Sub-Store-abe6a96944724dc6a36833d5c9ab7c87)
+[Docker 版](https://hub.docker.com/r/xream/sub-store), [之前整理的一些搭建教程](https://xream.notion.site/Sub-Store-abe6a96944724dc6a36833d5c9ab7c87), [Lucy 的教程](https://wiki.repcz.link/substore/install/)(感谢 Lucy 整理的教程, 非常详细. 但是最新的环境变量应总是以 [Docker 版](https://hub.docker.com/r/xream/sub-store) 为准)
 
 ## 排查
 
