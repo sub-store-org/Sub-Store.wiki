@@ -27,11 +27,17 @@
 sub.store = 127.0.0.1
 ```
 
-## [安装](https://github.com/sub-store-org/Sub-Store/tree/master/config)
+## 安装
 
-## [自建/Android 版如何排查](https://t.me/zhetengsha/1278)
+[代理 App 版](https://github.com/sub-store-org/Sub-Store/tree/master/config)
 
-## [代理 App 版如何排查](https://t.me/zhetengsha/1068) 
+Android 版: [Magisk, KernelSU & APatch 模块](https://t.me/zhetengsha/1008), [SubCase: Android App 版](https://github.com/sionnx/SubCase), [Termux 版](https://t.me/e58695/205)
+
+[Docker 版] (https://hub.docker.com/r/xream/sub-store), [之前整理的一些搭建教程](https://xream.notion.site/Sub-Store-abe6a96944724dc6a36833d5c9ab7c87)
+
+## 排查
+
+[自建/Android 版如何排查](https://t.me/zhetengsha/1278), [代理 App 版如何排查](https://t.me/zhetengsha/1068) 
 
 ## [本地节点/订阅怎么写](https://t.me/zhetengsha/824)
 
