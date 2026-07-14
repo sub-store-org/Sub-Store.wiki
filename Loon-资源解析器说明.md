@@ -38,7 +38,7 @@
 
 - `age-secret-key` 配置 age 解密私钥
 
-age 加密解密功能 可查看 https://t.me/zhetengsha/5876
+age 加密解密功能 可查看 https://telegram.me/zhetengsha/5876
 
 截图参考:
 
